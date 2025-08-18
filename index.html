@@ -1,1178 +1,260 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth dark">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GCEC Global Foundation</title>
-    <!-- Tailwind CSS for styling -->
+    <title>Corporate Karo - Jaipuri Craftsmanship for Institutions</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts for professional typography -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@500;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
-        :root {
-            --bg-color-dark: #111827;
-            --bg-color-light: #f9fafb;
-            --text-color-dark: #e5e7eb;
-            --text-color-light: #2c3e50;
-            --card-bg-dark: #1f2937;
-            --card-bg-light: #ffffff;
-            --border-color-dark: #374151;
-            --border-color-light: #e5e7eb;
-        }
-
         body {
             font-family: 'Inter', sans-serif;
-            background-color: var(--bg-color-dark);
-            color: var(--text-color-dark);
-            transition: background-color 0.3s ease, color 0.3s ease;
+            background-color: #111111;
+            color: #EAEAEA;
         }
-        
-        .dark {
-            --bg-color-dark: #111827;
-            --bg-color-light: #f9fafb;
-            --text-color-dark: #e5e7eb;
-            --text-color-light: #2c3e50;
-            --card-bg-dark: #1f2937;
-            --card-bg-light: #ffffff;
-            --border-color-dark: #374151;
-            --border-color-light: #e5e7eb;
+        .hero-bg {
+            background-image: url('https://placehold.co/1920x1080/1a1a1a/333333?text=Jaipuri+Textiles');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
         }
-
-        .light {
-            --bg-color-dark: #f9fafb;
-            --bg-color-light: #f9fafb;
-            --text-color-dark: #2c3e50;
-            --text-color-light: #2c3e50;
-            --card-bg-dark: #ffffff;
-            --card-bg-light: #ffffff;
-            --border-color-dark: #e5e7eb;
-            --border-color-light: #e5e7eb;
+        .gold-text {
+            color: #D4AF37;
         }
-
-        .bg-gray-900 { background-color: var(--bg-color-dark); }
-        .bg-gray-800 { background-color: #1f2937; }
-        .bg-gray-700 { background-color: #374151; }
-        .bg-gray-600 { background-color: #4b5563; }
-        .text-gray-200 { color: #e5e7eb; }
-        .text-gray-400 { color: #9ca3af; }
-        .text-gray-500 { color: #6b7280; }
-        .card { background-color: var(--card-bg-dark); }
-        .border-gray-700 { border-color: var(--border-color-dark); }
-
-        h1, h2, h3, .font-lora {
-            font-family: 'Lora', serif;
-        }
-        .text-primary {
-            color: #2563EB;
-        }
-        .bg-primary {
-            background-color: #2563EB;
-        }
-        .btn-primary {
-            background-color: #2563EB;
-            color: white;
-            padding: 1rem 2.5rem;
-            border-radius: 9999px;
-            font-weight: 600;
+        .btn-gold {
+            background-color: #D4AF37;
+            color: #111111;
             transition: all 0.3s ease;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
         }
-        .btn-primary:hover {
-            background-color: #1e40af;
+        .btn-gold:hover {
+            background-color: #E5C16B;
             transform: translateY(-2px);
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.2);
+        }
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: #A0A0A0;
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 3rem auto;
         }
         .card {
-            border-radius: 1rem;
-            padding: 2rem;
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s ease;
+            background-color: #1A1A1A;
+            border: 1px solid #2a2a2a;
+            transition: all 0.3s ease;
         }
         .card:hover {
             transform: translateY(-5px);
+            border-color: #D4AF37;
         }
-        .icon {
-            color: #2563EB;
-            font-size: 3rem;
+        nav a {
+            transition: color 0.3s ease;
         }
-        .chat-container {
-            height: 500px;
-            display: flex;
-            flex-direction: column;
-            background: #1f2937;
-            border-radius: 1rem;
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
-        }
-        .messages {
-            flex-grow: 1;
-            overflow-y: auto;
-            padding: 1rem;
-            display: flex;
-            flex-direction: column;
-        }
-        .message {
-            max-width: 80%;
-            padding: 0.75rem;
-            border-radius: 1rem;
-            margin-bottom: 0.5rem;
-        }
-        .user-message {
-            background-color: #2563EB;
-            color: white;
-            align-self: flex-end;
-        }
-        .bot-message {
-            background-color: #374151;
-            color: white;
-            align-self: flex-start;
-        }
-        .loading-dot {
-            display: inline-block;
-            width: 8px;
-            height: 8px;
-            background-color: #fff;
-            border-radius: 50%;
-            animation: bounce 1.4s infinite ease-in-out both;
-        }
-        .loading-dot:nth-child(1) { animation-delay: -0.32s; }
-        .loading-dot:nth-child(2) { animation-delay: -0.16s; }
-        @keyframes bounce {
-            0%, 80%, 100% { transform: scale(0); }
-            40% { transform: scale(1.0); }
-        }
-        
-        /* Parallax effect for sections */
-        .parallax {
-            background-attachment: fixed;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-size: cover;
-        }
-        
-        #hero-video-container {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-        }
-        #hero-video {
-            min-width: 100%;
-            min-height: 100%;
-            width: auto;
-            height: auto;
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            z-index: -1;
-        }
-        
-        /* Timeline for admissions */
-        .timeline {
-            position: relative;
-            margin: 0 auto;
-            padding: 2rem 0;
-        }
-        .timeline-item {
-            position: relative;
-            padding: 20px 0 20px 60px;
-        }
-        .timeline-item::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 20px;
-            width: 2px;
-            height: 100%;
-            background: #374151;
-        }
-        .timeline-item:last-child::before {
-            height: calc(100% - 20px);
-        }
-        .timeline-item .icon-wrapper {
-            position: absolute;
-            top: 20px;
-            left: 0;
-            width: 40px;
-            height: 40px;
-            background: #2563EB;
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.25rem;
-        }
-
-        /* Fade-in animation */
-        .fade-in {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        }
-        .fade-in.is-visible {
-            opacity: 1;
-            transform: translateY(0);
+        nav a:hover {
+            color: #D4AF37;
         }
     </style>
 </head>
-<body class="bg-gray-900">
+<body class="antialiased">
 
-    <!-- Firestore & Firebase JS SDKs -->
-    <script type="module">
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-        import { getFirestore, doc, addDoc, onSnapshot, collection, query, orderBy } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
-
-        window.firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : {};
-        window.initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;
-        window.appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
-
-        window.firebaseApp = initializeApp(window.firebaseConfig);
-        window.db = getFirestore(window.firebaseApp);
-        window.auth = getAuth(window.firebaseApp);
-        window.collection = collection;
-        window.query = query;
-        window.onSnapshot = onSnapshot;
-        window.orderBy = orderBy;
-        window.addDoc = addDoc;
-        window.isLoggedIn = false;
-
-        window.authReady = new Promise(async (resolve, reject) => {
-            try {
-                if (window.initialAuthToken) {
-                    await signInWithCustomToken(window.auth, window.initialAuthToken);
-                } else {
-                    await signInAnonymously(window.auth);
-                }
-                onAuthStateChanged(window.auth, (user) => {
-                    if (user) {
-                        window.userId = user.uid;
-                        console.log("Firebase initialized. User ID:", window.userId);
-                        resolve();
-                    }
-                });
-            } catch (e) {
-                console.error("Firebase initialization failed:", e);
-                window.userId = 'anonymous-' + Math.random().toString(36).substring(2, 11);
-                resolve();
-            }
-        });
-
-        window.coursesData = [
-            { id: 1, name: "BBA Program", type: "Undergraduate", description: "Provides a strong foundation in business administration with a blend of professional courses." },
-            { id: 2, name: "B.Com Program", type: "Undergraduate", description: "Comprehensive course covering financial accounting, taxation, and management for a global career." },
-            { id: 3, name: "MBA Program", type: "Postgraduate", description: "A postgraduate program designed to accelerate your career growth with specialized skills." },
-            { id: 4, name: "ACCA Tuitions", type: "Professional", description: "Tuitions for the Association of Chartered Certified Accountants, achieving over 50 All India Ranks." },
-            { id: 5, name: "CMA & CFA Tuitions", type: "Professional", description: "Specialized coaching for global finance and management certifications." },
-            { id: 6, name: "Professional Diplomas", type: "Professional", description: "Short-term courses focused on specific professional skills for immediate career advancement." },
-        ];
-
-        window.blogPosts = [
-            { id: 1, title: "Innovating Education for the Future", summary: "Learn how GCEC is leading the way in integrating professional skills with traditional degrees.", date: "Oct 26, 2023" },
-            { id: 2, title: "Student Spotlight: A Journey to Success", summary: "Read about the amazing journey of our recent MBA graduate and their career success.", date: "Oct 20, 2023" },
-            { id: 3, title: "The Power of an Integrated Curriculum", summary: "Explore how our unique curriculum prepares students for global careers.", date: "Oct 15, 2023" },
-        ];
-        
-        window.socialPosts = [
-            { id: 1, platform: 'X', handle: '@GCECGlobal', text: 'Our BBA students just launched their annual business case competition! Follow #GCECInnovates to see the action!', date: '3 hours ago' },
-            { id: 2, platform: 'Instagram', handle: '@GCECGlobal', text: 'Throwback to our amazing Graduation Ceremony! So proud of the Class of 2023! #GCECGrads', date: '1 day ago' },
-            { id: 3, platform: 'X', handle: '@GCECGlobal', text: 'Admissions are now open for the MBA program! Ready to elevate your career? Apply today!', date: '2 days ago' },
-        ];
-
-        window.recruiterLogos = [
-            "https://placehold.co/150x80/ffffff/000000?text=Company+1",
-            "https://placehold.co/150x80/ffffff/000000?text=Company+2",
-            "https://placehold.co/150x80/ffffff/000000?text=Company+3",
-            "https://placehold.co/150x80/ffffff/000000?text=Company+4",
-            "https://placehold.co/150x80/ffffff/000000?text=Company+5",
-            "https://placehold.co/150x80/ffffff/000000?text=Company+6",
-            "https://placehold.co/150x80/ffffff/000000?text=Company+7",
-            "https://placehold.co/150x80/ffffff/000000?text=Company+8",
-            "https://placehold.co/150x80/ffffff/000000?text=Company+9",
-            "https://placehold.co/150x80/ffffff/000000?text=Company+10",
-            "https://placehold.co/150x80/ffffff/000000?text=Company+11",
-            "https://placehold.co/150x80/ffffff/000000?text=Company+12",
-        ];
-
-        window.advisoryBoard = [
-            { name: "CA Paresh Gupta", role: "Founder & Chairman", photo: "https://placehold.co/100x100/1e40af/ffffff?text=Paresh+Gupta" },
-            { name: "Dr. CA Pooja Gupta", role: "Founder & Director", photo: "https://placehold.co/100x100/1e40af/ffffff?text=Pooja+Gupta" },
-            { name: "Dr. Ashok Gupta", role: "Chief Mentor", photo: "https://placehold.co/100x100/1e40af/ffffff?text=Ashok+Gupta" },
-            { name: "Dr. S. P. Gupta", role: "Advisor", photo: "https://placehold.co/100x100/1e40af/ffffff?text=S.P.+Gupta" },
-            { name: "Mrs. Meena Sharma", role: "Industry Expert", photo: "https://placehold.co/100x100/1e40af/ffffff?text=Meena+Sharma" },
-        ];
-
-        window.studentAchievers = [
-            { name: "Radhika Gupta", achievement: "All India Rank 1, ACCA", year: "2022", photo: "https://placehold.co/80x80/1e40af/ffffff?text=Radhika" },
-            { name: "Suresh Kumar", achievement: "Placed at Deloitte", year: "2023", photo: "https://placehold.co/80x80/1e40af/ffffff?text=Suresh" },
-            { name: "Anil Kumar", achievement: "All India Rank 2, CMA", year: "2023", photo: "https://placehold.co/80x80/1e40af/ffffff?text=Anil" },
-        ];
-        
-        window.startupAchievers = [
-            { name: "TechNova Solutions", founder: "Vikram Mehta", description: "Developed an AI-powered logistics platform." },
-            { name: "GreenEats", founder: "Priya Sharma", description: "An eco-friendly food delivery service." },
-        ];
-
-        window.testimonials = [
-             { id: '1', quote: "GCEC Foundation has been a pivotal part of my career. The blend of professional courses with a traditional degree is unmatched.", author: "Rahul Sharma, Class of '23" },
-             { id: '2', quote: "The faculty is incredibly supportive, and the real-world projects helped me secure a great job right after graduation.", author: "Priya Singh, Class of '22" },
-             { id: '3', quote: "The incubation center helped me launch my own startup. I couldn't have done it without their guidance!", author: "Vikram Mehta, Class of '24" },
-        ];
-
-        window.addEventListener('load', async () => {
-            await window.authReady;
-            setupChatbot();
-            setupTestimonials();
-            setupContactForm();
-            setupCounters();
-            setupCourses();
-            setupAdminDashboard();
-            setupLightDarkMode();
-            setupVisibilityAnimations();
-            setupBlogSection();
-            setupSocialSection();
-            setupRecruitersSection();
-            setupAdvisoryBoardSection();
-            setupStudentAchieversSection();
-            setupStartupAchieversSection();
-        });
-    </script>
-
-    <!-- Header & Navigation Bar -->
-    <header class="bg-gray-900 sticky top-0 z-50 shadow-lg">
-        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
-            <div class="flex-shrink-0">
-                <a href="#home" class="text-3xl font-bold text-gray-100 font-lora">GCEC Global Foundation</a>
-            </div>
+    <!-- Header -->
+    <header class="bg-black/80 backdrop-blur-sm fixed w-full z-50 top-0">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold gold-text tracking-wider">
+                Corporate Karo
+            </a>
             <div class="hidden md:flex space-x-8 items-center">
-                <a href="#home" class="text-gray-400 hover:text-white transition-colors">Home</a>
-                <a href="#about" class="text-gray-400 hover:text-white transition-colors">About Us</a>
-                <a href="#courses" class="text-gray-400 hover:text-white transition-colors">Courses</a>
-                <a href="#admissions" class="text-gray-400 hover:text-white transition-colors">Admissions</a>
-                <a href="#blog" class="text-gray-400 hover:text-white transition-colors">News</a>
-                <a href="#chatbot" class="text-gray-400 hover:text-white transition-colors">Chatbot</a>
-                <a href="#contact" class="text-gray-400 hover:text-white transition-colors">Contact</a>
-                <a href="#admin" class="text-gray-400 hover:text-white transition-colors">Admin</a>
-                <button id="theme-toggle" class="bg-gray-800 p-2 rounded-full text-white hover:bg-gray-700 transition-colors">
-                    <i class="fas fa-sun" id="theme-icon"></i>
-                </button>
+                <a href="#home" class="text-gray-300">Home</a>
+                <a href="#about" class="text-gray-300">About</a>
+                <a href="#craft" class="text-gray-300">Our Craft</a>
+                <a href="#products" class="text-gray-300">Products</a>
+                <a href="#contact" class="bg-gray-800 text-white py-2 px-4 rounded-lg hover:bg-gray-700 transition">Institutional Inquiries</a>
             </div>
-            <div class="md:hidden flex items-center gap-4">
-                 <button id="theme-toggle-mobile" class="bg-gray-800 p-2 rounded-full text-white hover:bg-gray-700 transition-colors">
-                    <i class="fas fa-sun" id="theme-icon-mobile"></i>
-                </button>
-                <button id="mobile-menu-btn" class="text-gray-500 hover:text-white focus:outline-none">
-                    <i class="fas fa-bars text-xl"></i>
-                </button>
-            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-300 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
         </nav>
         <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-gray-900 shadow-md py-4">
-            <a href="#home" class="block px-4 py-2 text-gray-400 hover:bg-gray-800">Home</a>
-            <a href="#about" class="block px-4 py-2 text-gray-400 hover:bg-gray-800">About Us</a>
-            <a href="#courses" class="block px-4 py-2 text-gray-400 hover:bg-gray-800">Courses</a>
-            <a href="#admissions" class="block px-4 py-2 text-gray-400 hover:bg-gray-800">Admissions</a>
-            <a href="#blog" class="block px-4 py-2 text-gray-400 hover:bg-gray-800">News</a>
-            <a href="#chatbot" class="block px-4 py-2 text-gray-400 hover:bg-gray-800">Chatbot</a>
-            <a href="#contact" class="block px-4 py-2 text-gray-400 hover:bg-gray-800">Contact</a>
-            <a href="#admin" class="block px-4 py-2 text-gray-400 hover:bg-gray-800">Admin</a>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4 space-y-2">
+            <a href="#home" class="block text-gray-300">Home</a>
+            <a href="#about" class="block text-gray-300">About</a>
+            <a href="#craft" class="block text-gray-300">Our Craft</a>
+            <a href="#products" class="block text-gray-300">Products</a>
+            <a href="#contact" class="block bg-gray-800 text-white py-2 px-4 rounded-lg hover:bg-gray-700 transition">Institutional Inquiries</a>
         </div>
     </header>
 
-    <!-- Hero Section with Video Background -->
-    <section id="home" class="relative bg-gray-800 text-white py-24 md:py-32 overflow-hidden">
-        <div id="hero-video-container">
-            <video id="hero-video" autoplay muted loop playsinline poster="https://www.gcecglobal.com/img/video-poster.jpg">
-                <source src="https://assets.mixkit.co/videos/preview/mixkit-group-of-students-studying-in-a-library-4841-large.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-        </div>
-        <div class="absolute inset-0 bg-gray-900 opacity-70"></div>
-        <div class="relative max-w-7xl mx-auto px-4 text-center z-10 fade-in">
-            <h1 class="font-lora text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-4">
-                Redefining Education Through Professional Excellence
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center text-center text-white pt-20">
+        <div class="bg-black/60 p-8 md:p-16 rounded-lg">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
+                Jaipur's Artistry, <span class="gold-text">Tailored for Your Institution</span>
             </h1>
-            <p class="text-lg sm:text-xl md:text-2xl font-light mb-8 max-w-3xl mx-auto">
-                India's first college to integrate professional courses with undergraduate and postgraduate degree programs.
+            <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                Handcrafted textiles for leading corporations, universities, colleges, and schools.
             </p>
-            <a href="#courses" class="btn-primary inline-block">
-                Explore Our Courses
+            <a href="#products" class="btn-gold font-bold py-3 px-8 rounded-lg text-lg uppercase tracking-wider">
+                Explore Our Solutions
             </a>
         </div>
     </section>
 
-    <!-- Our Difference Section -->
-    <section id="difference" class="py-16 md:py-24 bg-gray-900 text-gray-200 fade-in">
-        <div class="max-w-7xl mx-auto px-4 text-center">
-            <h2 class="font-lora text-3xl md:text-4xl font-bold mb-8">Our Difference</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-left">
-                <div class="card">
-                    <h3 class="font-lora text-2xl font-bold mb-2">Integrated Learning</h3>
-                    <p class="text-gray-400">We blend professional courses like ACCA and CMA with traditional degree programs.</p>
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-[#141414]">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">Weaving Tradition into <span class="gold-text">Modern Brands</span></h2>
+            <p class="section-subtitle">
+                Corporate Karo bridges the gap between the rich heritage of Jaipuri artisans and the sophisticated needs of modern institutions.
+            </p>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://placehold.co/600x400/1a1a1a/333333?text=Jaipur+Artisan" alt="Jaipur Artisan" class="rounded-lg shadow-2xl w-full h-auto object-cover">
                 </div>
-                <div class="card">
-                    <h3 class="font-lora text-2xl font-bold mb-2">100% Placements</h3>
-                    <p class="text-gray-400">Our commitment to career-focused education ensures a 100% placement record.</p>
-                </div>
-                <div class="card">
-                    <h3 class="font-lora text-2xl font-bold mb-2">Expert Faculty</h3>
-                    <p class="text-gray-400">Learn from seasoned professionals including CA Paresh Gupta and Dr. CA Pooja Gupta.</p>
-                </div>
-                <div class="card">
-                    <h3 class="font-lora text-2xl font-bold mb-2">In-house Incubation</h3>
-                    <p class="text-gray-400">We provide an in-house center to support student startups and innovative projects.</p>
+                <div class="md:w-1/2">
+                    <h3 class="text-3xl font-semibold mb-4">Our Philosophy</h3>
+                    <p class="text-gray-400 mb-4 leading-relaxed">
+                        We partner with local craftspeople from Jaipur, championing traditional techniques to create exceptional products. Our mission is to empower these artisans by bringing their masterful work to a larger stage, ensuring every piece tells a story of heritage and quality.
+                    </p>
+                    <p class="text-gray-400 leading-relaxed">
+                        By choosing us, you not only elevate your brand with authentic, handcrafted goods but also support the preservation of local artistry and contribute to sustainable livelihoods.
+                    </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Interactive Achievements Section with Parallax -->
-    <section id="achievements" class="parallax py-16 bg-gray-900 fade-in" style="background-image: url('https://placehold.co/1920x1080/1f2937/d1d5db?text=Abstract+Background');">
-        <div class="max-w-7xl mx-auto px-4 text-center bg-gray-900 bg-opacity-80 rounded-lg p-8">
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
-                <div class="counter-container text-center">
-                    <div class="text-5xl md:text-6xl font-bold text-primary mb-2">
-                        <span class="counter" data-target="50">0</span>+
+    <!-- The Jaipur Legacy Section -->
+    <section id="craft" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">The <span class="gold-text">Jaipur Legacy</span></h2>
+            <p class="section-subtitle">
+                Our products are infused with the soul of Jaipur, utilizing age-old techniques passed down through generations.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="card p-6 text-center">
+                    <img src="https://placehold.co/500x350/1a1a1a/D4AF37?text=Block+Printing" alt="Block Printing" class="rounded-lg mb-4 w-full h-auto object-cover">
+                    <h3 class="text-2xl font-semibold mb-2 gold-text">Hand Block Printing</h3>
+                    <p class="text-gray-400">Intricate patterns carved into wooden blocks are meticulously hand-stamped onto fabric, creating unique and timeless designs.</p>
+                </div>
+                <div class="card p-6 text-center">
+                    <img src="https://placehold.co/500x350/1a1a1a/D4AF37?text=Embroidery" alt="Embroidery" class="rounded-lg mb-4 w-full h-auto object-cover">
+                    <h3 class="text-2xl font-semibold mb-2 gold-text">Artisanal Embroidery</h3>
+                    <p class="text-gray-400">Our skilled artisans employ a variety of traditional embroidery styles to add texture, elegance, and a bespoke touch to your products.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-[#141414]">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">Solutions for <span class="gold-text">Institutions</span></h2>
+            <p class="section-subtitle">
+                Discover our range of customizable products, perfectly suited for the corporate and educational sectors.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product Card 1 -->
+                <div class="card rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://placehold.co/400x300/1a1a1a/D4AF37?text=Institutional+Linens" alt="Institutional Linens" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 gold-text">Institutional Linens</h3>
+                        <p class="text-gray-400">Durable and elegant bedsheets & covers for university hostels and corporate guesthouses.</p>
                     </div>
-                    <div class="text-xl text-gray-400">All India Ranks</div>
                 </div>
-                <div class="counter-container text-center">
-                    <div class="text-5xl md:text-6xl font-bold text-primary mb-2">
-                        <span class="counter" data-target="100">0</span>%
+                <!-- Product Card 2 -->
+                <div class="card rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://placehold.co/400x300/1a1a1a/D4AF37?text=Custom+Uniforms" alt="Corporate Uniforms" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 gold-text">Corporate Uniforms</h3>
+                        <p class="text-gray-400">Reflect your brand's identity with custom uniforms featuring subtle, handcrafted details.</p>
                     </div>
-                    <div class="text-xl text-gray-400">Placement Record</div>
                 </div>
-                <div class="counter-container text-center">
-                    <div class="text-5xl md:text-6xl font-bold text-primary mb-2">
-                        <span class="counter" data-target="1000">0</span>+
+                <!-- Product Card 3 -->
+                <div class="card rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://placehold.co/400x300/1a1a1a/D4AF37?text=Event+Merchandise" alt="Event Merchandise" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 gold-text">Event Merchandise</h3>
+                        <p class="text-gray-400">Custom hoodies, tees, and more for college fests, corporate events, and school functions.</p>
                     </div>
-                    <div class="text-xl text-gray-400">Happy Students</div>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Us Section with Parallax -->
-    <section id="about" class="parallax py-16 md:py-24 bg-gray-800 text-gray-200 fade-in" style="background-image: url('https://placehold.co/1920x1080/111827/d1d5db?text=About+Us+Background');">
-        <div class="max-w-4xl mx-auto px-4 text-center bg-gray-800 bg-opacity-80 rounded-lg p-8">
-            <h2 class="font-lora text-4xl font-bold mb-4">Our Story</h2>
-            <p id="about-text" class="text-lg mb-8">
-                <img src="https://www.gcecglobal.com/img/paresh-gupta.webp" alt="CA Paresh Gupta" class="rounded-full float-left mr-6 mb-4 w-32 h-32 object-cover">
-                <img src="https://www.gcecglobal.com/img/pooja-gupta.webp" alt="Dr. CA Pooja Gupta" class="rounded-full float-right ml-6 mb-4 w-32 h-32 object-cover">
-                GCEC Global Foundation, established by **CA Paresh Gupta and Dr. CA Pooja Gupta**, is India's first college to integrate professional courses with undergraduate and postgraduate degree programs. Our mission is to provide an education that bridges the gap between traditional academia and professional excellence, ensuring every student is ready for a global career.
-            </p>
-            <p class="text-lg">
-                We are committed to fostering a culture of excellence, innovation, and ethical leadership, preparing our students to be global citizens and future leaders.
-            </p>
-        </div>
-    </section>
-
-    <!-- Student Achievers Section -->
-    <section id="achievers" class="py-16 md:py-24 bg-gray-900 text-gray-200 fade-in">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="font-lora text-3xl md:text-4xl font-bold mb-4">Our Achievers</h2>
-            <p class="text-gray-400 max-w-2xl mx-auto mb-12">
-                Celebrating the success of our students and alumni who have excelled in their fields.
-            </p>
-            <div id="student-achievers-container" class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Achievers will be dynamically inserted here -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Startup Achievers Section -->
-    <section id="startups" class="py-16 md:py-24 bg-gray-800 text-gray-200 fade-in">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="font-lora text-3xl md:text-4xl font-bold mb-4">Startup Achievers</h2>
-            <p class="text-gray-400 max-w-2xl mx-auto mb-12">
-                Our in-house incubation center supports students in launching successful ventures.
-            </p>
-            <div id="startup-achievers-container" class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Startups will be dynamically inserted here -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Advisory Board Section -->
-    <section id="advisory-board" class="py-16 md:py-24 bg-gray-900 text-gray-200 fade-in">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="font-lora text-3xl md:text-4xl font-bold mb-4">Our Advisory Board</h2>
-            <p class="text-gray-400 max-w-2xl mx-auto mb-12">
-                Guidance from industry leaders and experts helps shape our curriculum and vision.
-            </p>
-            <div id="advisory-board-container" class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Board members will be dynamically inserted here -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="py-16 md:py-24 bg-gray-900 text-gray-200 fade-in">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="font-lora text-3xl md:text-4xl font-bold mb-4">What Our Students Say</h2>
-            <p class="text-gray-400 max-w-2xl mx-auto mb-12">
-                Hear from our community and learn about their journey at GCEC Global Foundation.
-            </p>
-            <div id="testimonials-container" class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Testimonials will be dynamically inserted here -->
-                <p class="col-span-1 md:col-span-3 text-center text-gray-400">Loading testimonials...</p>
-            </div>
-            <div id="video-testimonial" class="mt-16 fade-in">
-                <h3 class="font-lora text-2xl font-bold mb-4">Hear From Our Students</h3>
-                <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg aspect-video max-w-3xl mx-auto">
-                    <iframe width="100%" height="100%" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <!-- Product Card 4 -->
+                <div class="card rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://placehold.co/400x300/1a1a1a/D4AF37?text=Bespoke+Gifting" alt="Bespoke Gifting" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 gold-text">Bespoke Gifting</h3>
+                        <p class="text-gray-400">Unique, handcrafted corporate gifts that leave a lasting impression.</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
     
-    <!-- Blog/News Section -->
-    <section id="blog" class="py-16 md:py-24 bg-gray-800 text-gray-200 fade-in">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="font-lora text-3xl md:text-4xl font-bold mb-4">Latest News & Blog</h2>
-            <p class="text-gray-400 max-w-2xl mx-auto mb-12">
-                Stay updated with our latest articles, events, and student achievements.
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">Institutional & <span class="gold-text">Bulk Inquiries</span></h2>
+            <p class="section-subtitle">
+                Let's collaborate. Reach out to us for a consultation on how we can meet your institution's specific needs.
             </p>
-            <div id="blog-container" class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Blog posts will be dynamically inserted here -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Courses Section with Filter -->
-    <section id="courses" class="py-16 md:py-24 bg-gray-800 text-gray-200 fade-in">
-        <div class="max-w-7xl mx-auto px-4 text-center">
-            <h2 class="font-lora text-4xl font-bold mb-8">Our Programs</h2>
-            <div class="mb-8 flex flex-col md:flex-row justify-center items-center gap-4">
-                <input type="text" id="course-search" placeholder="Search courses..." class="p-3 rounded-lg bg-gray-700 text-gray-200 border border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary">
-                <select id="course-filter" class="p-3 rounded-lg bg-gray-700 text-gray-200 border border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary">
-                    <option value="all">All Programs</option>
-                    <option value="Undergraduate">Undergraduate</option>
-                    <option value="Postgraduate">Postgraduate</option>
-                    <option value="Professional">Professional</option>
-                </select>
-            </div>
-            <div id="courses-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Course cards will be dynamically inserted here -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Recruiters Section -->
-    <section id="recruiters" class="py-16 md:py-24 bg-gray-900 text-gray-200 fade-in">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="font-lora text-3xl md:text-4xl font-bold mb-4">Our Recruiters</h2>
-            <p class="text-gray-400 max-w-2xl mx-auto mb-12">
-                Our students are placed in top companies across various industries.
-            </p>
-            <div id="recruiters-container" class="flex flex-wrap items-center justify-center gap-8">
-                <!-- Recruiter logos will be dynamically inserted here -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Admissions Section -->
-    <section id="admissions" class="py-16 md:py-24 bg-gray-900 text-gray-200 fade-in">
-        <div class="max-w-4xl mx-auto px-4 text-center">
-            <h2 class="font-lora text-4xl font-bold mb-8">Admissions Process</h2>
-            <div class="timeline text-left">
-                <div class="timeline-item">
-                    <div class="icon-wrapper"><i class="fas fa-file-alt"></i></div>
-                    <h3 class="font-lora text-2xl font-bold">Step 1: Application</h3>
-                    <p class="text-gray-400 mt-2">Complete and submit the online application form with all required documents.</p>
-                </div>
-                <div class="timeline-item">
-                    <div class="icon-wrapper"><i class="fas fa-calendar-alt"></i></div>
-                    <h3 class="font-lora text-2xl font-bold">Step 2: Entrance Exam</h3>
-                    <p class="text-gray-400 mt-2">Schedule and appear for the GCEC entrance examination.</p>
-                </div>
-                <div class="timeline-item">
-                    <div class="icon-wrapper"><i class="fas fa-users"></i></div>
-                    <h3 class="font-lora text-2xl font-bold">Step 3: Interview</h3>
-                    <p class="text-gray-400 mt-2">Attend a personal interview with our admissions panel.</p>
-                </div>
-                <div class="timeline-item">
-                    <div class="icon-wrapper"><i class="fas fa-check-circle"></i></div>
-                    <h3 class="font-lora text-2xl font-bold">Step 4: Enrollment</h3>
-                    <p class="text-gray-400 mt-2">Upon selection, complete your enrollment and begin your journey at GCEC.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Social Media Section -->
-    <section id="social" class="py-16 md:py-24 bg-gray-800 text-gray-200 fade-in">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="font-lora text-3xl md:text-4xl font-bold mb-4">Connect With Us</h2>
-            <p class="text-gray-400 max-w-2xl mx-auto mb-12">
-                Follow our latest updates on social media.
-            </p>
-            <div id="social-container" class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Social posts will be dynamically inserted here -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Chatbot Section -->
-    <section id="chatbot" class="py-16 md:py-24 bg-gray-900 fade-in">
-        <div class="max-w-xl mx-auto px-4">
-            <h2 class="font-lora text-3xl md:text-4xl font-bold text-center mb-8">Talk to Our AI Assistant</h2>
-            <div class="chat-container">
-                <div id="messages" class="messages">
-                    <div class="text-center text-gray-500 mt-24">
-                        <p>Welcome! Ask me anything about GCEC Global Foundation.</p>
-                        <p id="user-id-display" class="mt-2 text-sm"></p>
-                    </div>
-                </div>
-                <div class="flex p-4 border-t border-gray-700">
-                    <input type="text" id="chat-input" class="flex-1 p-3 rounded-l-xl bg-gray-700 text-gray-200 border border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Ask a question...">
-                    <button id="chat-send-btn" class="bg-primary text-white py-3 px-6 rounded-r-xl hover:bg-blue-600 transition-colors">Send</button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Form Section -->
-    <section id="contact" class="py-16 md:py-24 bg-gray-800 fade-in">
-        <div class="max-w-2xl mx-auto px-4">
-            <h2 class="font-lora text-3xl md:text-4xl font-bold text-center mb-8">Get In Touch</h2>
-            <form id="contact-form" class="bg-gray-900 p-8 rounded-xl shadow-lg">
-                <div class="mb-4">
-                    <label for="name" class="block text-gray-400 font-semibold mb-2">Name</label>
-                    <input type="text" id="name" class="w-full p-3 rounded-lg bg-gray-700 text-gray-200 border border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary" required>
-                </div>
-                <div class="mb-4">
-                    <label for="email" class="block text-gray-400 font-semibold mb-2">Email</label>
-                    <input type="email" id="email" class="w-full p-3 rounded-lg bg-gray-700 text-gray-200 border border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary" required>
-                </div>
-                <div class="mb-6">
-                    <label for="message" class="block text-gray-400 font-semibold mb-2">Message</label>
-                    <textarea id="message" rows="4" class="w-full p-3 rounded-lg bg-gray-700 text-gray-200 border border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary" required></textarea>
-                </div>
-                <button type="submit" id="contact-submit-btn" class="w-full bg-primary text-white py-3 px-8 rounded-lg font-bold hover:bg-blue-600 transition-colors">
-                    Send Message
-                </button>
-                <p id="contact-status" class="mt-4 text-center text-sm"></p>
-            </form>
-            <div class="mt-16 bg-gray-900 rounded-xl p-8 shadow-lg">
-                <h3 class="font-lora text-2xl font-bold mb-4">Our Location</h3>
-                <div class="aspect-w-16 aspect-h-9 rounded-lg overflow-hidden">
-                    <!-- Placeholder for embedded map -->
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.129377464047!2d75.79586321451996!3d26.901594983136267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db6b3b28b7a97%3A0x6a0a09c25f4a7c87!2sGCEC%20Global%20Foundation%20Pvt%20Ltd!5e0!3m2!1sen!2sin!4v1660636901844!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Admin Dashboard Section -->
-    <section id="admin" class="py-16 md:py-24 bg-gray-900 text-gray-200 fade-in">
-        <div class="max-w-2xl mx-auto px-4 text-center">
-            <h2 class="font-lora text-4xl font-bold mb-8">Admin Dashboard</h2>
-            <div id="admin-login-form">
-                <form id="login-form" class="bg-gray-800 p-8 rounded-xl shadow-lg">
-                    <h3 class="text-2xl font-bold mb-4">Admin Login</h3>
-                    <div class="mb-4">
-                        <input type="text" id="admin-username" class="w-full p-3 rounded-lg bg-gray-700 text-gray-200 border border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Username">
+            <div class="max-w-2xl mx-auto bg-[#1A1A1A] p-8 rounded-lg border border-[#2a2a2a]">
+                <form>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <input type="text" placeholder="Your Name" class="w-full bg-[#111] text-gray-300 p-3 rounded-lg border border-[#333] focus:outline-none focus:border-gold-text">
+                        <input type="email" placeholder="Official Email" class="w-full bg-[#111] text-gray-300 p-3 rounded-lg border border-[#333] focus:outline-none focus:border-gold-text">
                     </div>
                     <div class="mb-6">
-                        <input type="password" id="admin-password" class="w-full p-3 rounded-lg bg-gray-700 text-gray-200 border border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Password">
+                        <input type="text" placeholder="Institution / Company Name" class="w-full bg-[#111] text-gray-300 p-3 rounded-lg border border-[#333] focus:outline-none focus:border-gold-text">
                     </div>
-                    <button type="submit" class="w-full bg-primary text-white py-3 px-8 rounded-lg font-bold hover:bg-blue-600 transition-colors">Login</button>
-                    <p id="login-status" class="mt-4 text-sm"></p>
+                    <div class="mb-6">
+                        <textarea placeholder="Your Requirements" rows="5" class="w-full bg-[#111] text-gray-300 p-3 rounded-lg border border-[#333] focus:outline-none focus:border-gold-text"></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn-gold font-bold py-3 px-8 rounded-lg text-lg uppercase tracking-wider">
+                            Submit Inquiry
+                        </button>
+                    </div>
                 </form>
-            </div>
-            <div id="admin-dashboard-content" class="hidden">
-                <h3 class="text-2xl font-bold mb-4">Welcome, Admin!</h3>
-                <p class="text-gray-400 mb-8">This is a mock dashboard. All data is for demonstration purposes only.</p>
-                
-                <h4 class="text-xl font-bold mb-4 text-left">Contact Submissions</h4>
-                <div id="contact-list" class="bg-gray-800 p-6 rounded-lg text-left max-h-80 overflow-y-auto">
-                    <!-- Contact submissions will be loaded here -->
-                    <p class="text-gray-500 text-center">Loading submissions...</p>
-                </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-gray-900 text-gray-500 py-12 fade-in">
-        <div class="max-w-7xl mx-auto px-4 text-center">
-            <p>&copy; 2023 GCEC Global Foundation. All rights reserved.</p>
+    <footer class="bg-black py-8">
+        <div class="container mx-auto px-6 text-center text-gray-500">
+            <p class="text-2xl font-bold gold-text tracking-wider mb-4">Corporate Karo</p>
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="#" class="hover:text-gold-text">Facebook</a>
+                <a href="#" class="hover:text-gold-text">Instagram</a>
+                <a href="#" class="hover:text-gold-text">LinkedIn</a>
+            </div>
+            <p>&copy; 2024 Corporate Karo. All Rights Reserved.</p>
         </div>
     </footer>
-
+    
     <script>
-        // Global variables and utility functions
-        const apiKey = "";
-        const apiUrl = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=" + apiKey;
-
-        async function fetchWithBackoff(url, options, retries = 5, delay = 1000) {
-            for (let i = 0; i < retries; i++) {
-                try {
-                    const response = await fetch(url, options);
-                    if (response.status === 429 && i < retries - 1) {
-                        await new Promise(resolve => setTimeout(resolve, delay));
-                        delay *= 2;
-                        continue;
-                    }
-                    return response;
-                } catch (error) {
-                    if (i < retries - 1) {
-                        await new Promise(resolve => setTimeout(resolve, delay));
-                        delay *= 2;
-                        continue;
-                    }
-                    throw error;
-                }
-            }
-            throw new Error('API call failed after multiple retries.');
-        }
-
         // Mobile menu toggle
-        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
-            document.getElementById('mobile-menu').classList.toggle('hidden');
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
         });
 
-        // Setup for dynamic features
-        function setupChatbot() {
-            const chatInput = document.getElementById('chat-input');
-            const chatSendBtn = document.getElementById('chat-send-btn');
-            const messagesContainer = document.getElementById('messages');
-            const userIdDisplay = document.getElementById('user-id-display');
-
-            if (window.userId) {
-                userIdDisplay.textContent = `User ID: ${window.userId}`;
-            }
-
-            window.authReady.then(() => {
-                const chatRef = window.db ? window.collection(window.db, 'artifacts', window.appId, 'users', window.userId, 'chat') : null;
-                if (!chatRef) return;
-                
-                const q = window.query(chatRef, window.orderBy('timestamp'));
-                window.onSnapshot(q, (snapshot) => {
-                    messagesContainer.innerHTML = '';
-                    snapshot.forEach(doc => {
-                        const msg = doc.data();
-                        const msgElement = document.createElement('div');
-                        msgElement.classList.add('message', msg.role === 'user' ? 'user-message' : 'bot-message');
-                        msgElement.textContent = msg.text;
-                        messagesContainer.appendChild(msgElement);
-                    });
-                    messagesContainer.scrollTop = messagesContainer.scrollHeight;
-                });
-            });
-
-            const sendMessage = async () => {
-                const text = chatInput.value.trim();
-                if (text === '') return;
-                chatInput.value = '';
-
-                const userMessage = {
-                    text,
-                    role: 'user',
-                    timestamp: Date.now()
-                };
-
-                const chatRef = window.collection(window.db, 'artifacts', window.appId, 'users', window.userId, 'chat');
-                
-                const loadingIndicator = document.createElement('div');
-                loadingIndicator.classList.add('message', 'bot-message');
-                loadingIndicator.innerHTML = '<span class="loading-dot"></span><span class="loading-dot"></span><span class="loading-dot"></span>';
-                messagesContainer.appendChild(loadingIndicator);
-                messagesContainer.scrollTop = messagesContainer.scrollHeight;
-
-                await window.addDoc(chatRef, userMessage);
-
-                const websiteContent = `
-                GCEC Global Foundation is an educational institution in Jaipur, India. It's India's first college to integrate professional courses with undergraduate and postgraduate degree programs. We have achieved over 50 All India Ranks in ACCA exams and boast a 100% placement record for the last six years.
-                The founders are CA Paresh Gupta and Dr. CA Pooja Gupta.
-                
-                Our courses include:
-                - BBA Program: A dynamic program providing a strong foundation in business administration.
-                - B.Com Program: Comprehensive course covering financial accounting, taxation, and management.
-                - MBA Program: A postgraduate program with specializations to accelerate your career growth.
-                - ACCA Tuitions: Professional certification courses for aspiring accountants and finance experts.
-                - CMA & CFA Tuitions: Specialized coaching for global finance and management certifications.
-                - Professional Diplomas: Short-term courses focused on specific skills for immediate career advancement.
-                
-                Our admissions process has four steps:
-                1. Application: Complete and submit the online application form.
-                2. Entrance Exam: Schedule and appear for the GCEC entrance examination.
-                3. Interview: Attend a personal interview with our admissions panel.
-                4. Enrollment: Upon selection, complete your enrollment.
-                
-                Our Difference: We offer integrated learning, 100% placements, expert faculty, and an in-house incubation center.
-                Our Achievers: Our students have achieved great success, including Radhika Gupta (All India Rank 1, ACCA) and Suresh Kumar (placed at Deloitte).
-                Startup Achievers: Our incubation center has helped launch startups like TechNova Solutions and GreenEats.
-                Our Advisory Board: We have an Advisory Board with members like Dr. A. K. Gupta and Mrs. Meena Sharma.
-                Our Recruiters: Our students are recruited by top companies like Deloitte and others.
-
-                Blog/News: We regularly post news and updates about our events, students, and curriculum. Our latest posts include: "Innovating Education for the Future," "Student Spotlight: A Journey to Success," and "The Power of an Integrated Curriculum."
-                
-                Social Media: We are active on X and Instagram. Our social media content includes updates on student life and events.
-                
-                Location: We are located in Jaipur.
-                `;
-
-                const geminiPrompt = `You are an AI assistant for the GCEC Global Foundation website. Use the following context to answer the user's question accurately and concisely. Do not make up information. If the answer is not in the context, say you don't have enough information.
-
-                Context: ${websiteContent}
-
-                User's Question: ${text}`;
-                
-                try {
-                    const payload = { contents: [{ role: 'user', parts: [{ text: geminiPrompt }] }] };
-                    const response = await fetchWithBackoff(apiUrl, {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify(payload)
-                    });
-                    const result = await response.json();
-                    const botResponse = result?.candidates?.[0]?.content?.parts?.[0]?.text || "I'm sorry, I couldn't generate a response. Please try again later.";
-                    await window.addDoc(chatRef, { text: botResponse, role: 'model', timestamp: Date.now() });
-
-                } catch (error) {
-                    console.error("Error with Gemini API:", error);
-                    await window.addDoc(chatRef, { text: "I'm sorry, I am currently experiencing some issues. Please try again later.", role: 'model', timestamp: Date.now() });
-                } finally {
-                    loadingIndicator.remove();
-                }
-            };
-
-            chatSendBtn.addEventListener('click', sendMessage);
-            chatInput.addEventListener('keypress', (e) => {
-                if (e.key === 'Enter') sendMessage();
-            });
-        }
-
-        function setupTestimonials() {
-            const testimonialsContainer = document.getElementById('testimonials-container');
-            
-            // Using a static testimonials array for now
-            const staticTestimonials = [
-                { id: '1', quote: "GCEC Foundation has been a pivotal part of my career. The blend of professional courses with a traditional degree is unmatched.", author: "Rahul Sharma, Class of '23" },
-                { id: '2', quote: "The faculty is incredibly supportive, and the real-world projects helped me secure a great job right after graduation.", author: "Priya Singh, Class of '22" },
-                { id: '3', quote: "The incubation center helped me launch my own startup. I couldn't have done it without their guidance!", author: "Vikram Mehta, Class of '24" },
-            ];
-
-            // In a real application, you would connect this to a database
-            displayTestimonials(staticTestimonials);
-
-            function displayTestimonials(testimonials) {
-                testimonialsContainer.innerHTML = '';
-                testimonials.forEach(testimonial => {
-                    const testimonialHTML = `
-                        <div class="card text-center">
-                            <p class="text-lg italic mb-4">"${testimonial.quote}"</p>
-                            <p class="font-semibold text-primary">— ${testimonial.author}</p>
-                        </div>
-                    `;
-                    testimonialsContainer.insertAdjacentHTML('beforeend', testimonialHTML);
-                });
-            }
-        }
-
-        function setupCourses() {
-            const courseSearch = document.getElementById('course-search');
-            const courseFilter = document.getElementById('course-filter');
-            const coursesContainer = document.getElementById('courses-container');
-
-            function renderCourses(courses) {
-                coursesContainer.innerHTML = '';
-                if (courses.length === 0) {
-                    coursesContainer.innerHTML = '<p class="col-span-full text-center text-gray-400">No courses found matching your criteria.</p>';
-                    return;
-                }
-                courses.forEach(course => {
-                    const courseHTML = `
-                        <div class="card text-center">
-                            <h3 class="font-lora text-xl font-bold mb-2">${course.name}</h3>
-                            <p class="text-gray-400">${course.description}</p>
-                            <a href="#" class="inline-block text-primary mt-4 font-medium hover:underline">Learn More →</a>
-                        </div>
-                    `;
-                    coursesContainer.insertAdjacentHTML('beforeend', courseHTML);
-                });
-            }
-
-            function filterCourses() {
-                const searchTerm = courseSearch.value.toLowerCase();
-                const filterType = courseFilter.value;
-
-                const filtered = window.coursesData.filter(course => {
-                    const matchesSearch = course.name.toLowerCase().includes(searchTerm) || course.description.toLowerCase().includes(searchTerm);
-                    const matchesFilter = filterType === 'all' || course.type === filterType;
-                    return matchesSearch && matchesFilter;
-                });
-                renderCourses(filtered);
-            }
-
-            courseSearch.addEventListener('input', filterCourses);
-            courseFilter.addEventListener('change', filterCourses);
-
-            renderCourses(window.coursesData);
-        }
-        
-        function setupBlogSection() {
-            const blogContainer = document.getElementById('blog-container');
-            if (blogContainer) {
-                window.blogPosts.forEach(post => {
-                    const postHTML = `
-                        <div class="card text-left">
-                            <h3 class="font-lora text-2xl font-bold mb-2 text-primary">${post.title}</h3>
-                            <p class="text-gray-400 mb-2">${post.summary}</p>
-                            <p class="text-xs text-gray-500">${post.date}</p>
-                        </div>
-                    `;
-                    blogContainer.insertAdjacentHTML('beforeend', postHTML);
-                });
-            }
-        }
-        
-        function setupSocialSection() {
-            const socialContainer = document.getElementById('social-container');
-             if (socialContainer) {
-                window.socialPosts.forEach(post => {
-                    const postHTML = `
-                        <div class="card text-left">
-                            <div class="flex items-center gap-2 mb-2">
-                                <i class="fab fa-${post.platform.toLowerCase()} text-xl text-blue-400"></i>
-                                <span class="font-semibold">${post.handle}</span>
-                            </div>
-                            <p class="text-gray-400 mb-2">${post.text}</p>
-                            <p class="text-xs text-gray-500">${post.date}</p>
-                        </div>
-                    `;
-                    socialContainer.insertAdjacentHTML('beforeend', postHTML);
-                });
-            }
-        }
-
-        function setupContactForm() {
-            const contactForm = document.getElementById('contact-form');
-            const contactStatus = document.getElementById('contact-status');
-            const contactSubmitBtn = document.getElementById('contact-submit-btn');
-
-            contactForm.addEventListener('submit', async (e) => {
-                e.preventDefault();
-                contactSubmitBtn.disabled = true;
-                contactStatus.textContent = 'Submitting...';
-                
-                const formData = {
-                    name: contactForm.querySelector('#name').value,
-                    email: contactForm.querySelector('#email').value,
-                    message: contactForm.querySelector('#message').value,
-                    timestamp: new Date()
-                };
-
-                try {
-                    await window.authReady;
-                    if (!window.db || !window.userId) {
-                        throw new Error('Database not available.');
-                    }
-                    const contactRef = window.collection(window.db, 'artifacts', window.appId, 'users', window.userId, 'contact_submissions');
-                    await window.addDoc(contactRef, formData);
-                    contactStatus.textContent = 'Your message has been sent successfully!';
-                    contactStatus.className = 'mt-4 text-center text-sm text-green-500';
-                    contactForm.reset();
-                } catch (error) {
-                    console.error("Error submitting contact form:", error);
-                    contactStatus.textContent = 'An error occurred. Please try again.';
-                    contactStatus.className = 'mt-4 text-center text-sm text-red-500';
-                } finally {
-                    contactSubmitBtn.disabled = false;
-                }
-            });
-        }
-
-        function setupCounters() {
-            const counters = document.querySelectorAll('.counter');
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const counterElement = entry.target;
-                        const target = parseInt(counterElement.dataset.target, 10);
-                        let currentCount = 0;
-                        const updateCounter = () => {
-                            const increment = target / 200;
-                            currentCount += increment;
-                            if (currentCount < target) {
-                                counterElement.textContent = Math.round(currentCount);
-                                requestAnimationFrame(updateCounter);
-                            } else {
-                                counterElement.textContent = target;
-                            }
-                        };
-                        updateCounter();
-                        observer.unobserve(counterElement); // Stop observing once animated
-                    }
-                });
-            }, { threshold: 0.5 }); // Trigger when 50% of the element is visible
-
-            counters.forEach(counter => {
-                observer.observe(counter);
-            });
-        }
-
-        function setupAdminDashboard() {
-            const loginForm = document.getElementById('login-form');
-            const adminLoginDiv = document.getElementById('admin-login-form');
-            const adminDashboardDiv = document.getElementById('admin-dashboard-content');
-            const loginStatus = document.getElementById('login-status');
-            const contactList = document.getElementById('contact-list');
-
-            loginForm.addEventListener('submit', (e) => {
-                e.preventDefault();
-                const username = e.target.querySelector('#admin-username').value;
-                const password = e.target.querySelector('#admin-password').value;
-
-                if (username === 'admin' && password === 'password') {
-                    loginStatus.textContent = '';
-                    adminLoginDiv.classList.add('hidden');
-                    adminDashboardDiv.classList.remove('hidden');
-                    window.isLoggedIn = true;
-                    loadAdminData();
-                } else {
-                    loginStatus.textContent = 'Invalid username or password.';
-                    loginStatus.className = 'mt-4 text-center text-sm text-red-500';
-                }
-            });
-
-            function loadAdminData() {
-                if (!window.isLoggedIn || !window.db || !window.userId) return;
-                
-                const contactRef = window.collection(window.db, 'artifacts', window.appId, 'users', window.userId, 'contact_submissions');
-                
-                window.onSnapshot(contactRef, (snapshot) => {
-                    contactList.innerHTML = '';
-                    if (snapshot.empty) {
-                        contactList.innerHTML = '<p class="text-gray-500 text-center">No submissions yet.</p>';
-                        return;
-                    }
-                    snapshot.forEach(doc => {
-                        const data = doc.data();
-                        const timestamp = data.timestamp ? new Date(data.timestamp.seconds * 1000).toLocaleString() : 'N/A';
-                        const itemHTML = `
-                            <div class="border-b border-gray-700 pb-4 mb-4">
-                                <p><strong>Name:</strong> ${data.name}</p>
-                                <p><strong>Email:</strong> ${data.email}</p>
-                                <p><strong>Message:</strong> ${data.message}</p>
-                                <p class="text-xs text-gray-400 mt-2">Submitted: ${timestamp}</p>
-                            </div>
-                        `;
-                        contactList.insertAdjacentHTML('beforeend', itemHTML);
-                    });
-                }, (error) => {
-                    console.error("Error loading admin data:", error);
-                    contactList.innerHTML = '<p class="text-red-500 text-center">Error loading submissions.</p>';
-                });
-            }
-        }
-        
-        function setupLightDarkMode() {
-            const body = document.body;
-            const themeToggleBtn = document.getElementById('theme-toggle');
-            const themeToggleBtnMobile = document.getElementById('theme-toggle-mobile');
-            const themeIcon = document.getElementById('theme-icon');
-            const themeIconMobile = document.getElementById('theme-icon-mobile');
-
-            const toggleTheme = () => {
-                if (body.classList.contains('dark')) {
-                    body.classList.remove('dark');
-                    body.classList.add('light');
-                    themeIcon.classList.remove('fa-sun');
-                    themeIcon.classList.add('fa-moon');
-                    themeIconMobile.classList.remove('fa-sun');
-                    themeIconMobile.classList.add('fa-moon');
-                } else {
-                    body.classList.remove('light');
-                    body.classList.add('dark');
-                    themeIcon.classList.remove('fa-moon');
-                    themeIcon.classList.add('fa-sun');
-                    themeIconMobile.classList.remove('fa-moon');
-                    themeIconMobile.classList.add('fa-sun');
-                }
-            };
-            themeToggleBtn.addEventListener('click', toggleTheme);
-            themeToggleBtnMobile.addEventListener('click', toggleTheme);
-        }
-        
-        function setupVisibilityAnimations() {
-            const sections = document.querySelectorAll('section');
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('is-visible');
-                    }
-                });
-            }, { threshold: 0.1 });
-            sections.forEach(section => {
-                section.classList.add('fade-in');
-                observer.observe(section);
-            });
-        }
-        
-        function setupRecruitersSection() {
-            const recruitersContainer = document.getElementById('recruiters-container');
-            window.recruiterLogos.forEach(logoUrl => {
-                const img = document.createElement('img');
-                img.src = logoUrl;
-                img.alt = "Recruiter Logo";
-                img.classList.add("h-16");
-                recruitersContainer.appendChild(img);
-            });
-        }
-        
-        function setupAdvisoryBoardSection() {
-            const advisoryBoardContainer = document.getElementById('advisory-board-container');
-            window.advisoryBoard.forEach(member => {
-                const memberHTML = `
-                    <div class="card text-center p-6">
-                        <img src="${member.photo}" alt="${member.name}" class="rounded-full mx-auto mb-4 w-24 h-24 object-cover">
-                        <h4 class="font-lora text-xl font-bold">${member.name}</h4>
-                        <p class="text-gray-400 text-sm">${member.role}</p>
-                    </div>
-                `;
-                advisoryBoardContainer.insertAdjacentHTML('beforeend', memberHTML);
-            });
-        }
-        
-        function setupStudentAchieversSection() {
-            const achieversContainer = document.getElementById('student-achievers-container');
-            window.studentAchievers.forEach(achiever => {
-                const achieverHTML = `
-                    <div class="card p-6 flex items-center gap-4 text-left">
-                        <img src="${achiever.photo}" alt="${achiever.name}" class="rounded-full w-20 h-20 object-cover">
-                        <div>
-                            <h4 class="font-lora text-xl font-bold text-primary">${achiever.name}</h4>
-                            <p class="text-gray-400">${achiever.achievement} (${achiever.year})</p>
-                        </div>
-                    </div>
-                `;
-                achieversContainer.insertAdjacentHTML('beforeend', achieverHTML);
-            });
-        }
-        
-        function setupStartupAchieversSection() {
-            const startupContainer = document.getElementById('startup-achievers-container');
-            window.startupAchievers.forEach(startup => {
-                const startupHTML = `
-                    <div class="card text-center p-6">
-                        <i class="fas fa-rocket text-4xl text-primary mb-4"></i>
-                        <h4 class="font-lora text-2xl font-bold">${startup.name}</h4>
-                        <p class="text-gray-400 mt-2">${startup.description}</p>
-                        <p class="text-sm text-gray-500 mt-2">Founded by: ${startup.founder}</p>
-                    </div>
-                `;
-                startupContainer.insertAdjacentHTML('beforeend', startupHTML);
+        // Close mobile menu when a link is clicked
+        const mobileMenuLinks = mobileMenu.getElementsByTagName('a');
+        for (let link of mobileMenuLinks) {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
             });
         }
     </script>
+
 </body>
 </html>
