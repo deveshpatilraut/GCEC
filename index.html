@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Corporate Karo - Jaipuri Craftsmanship for Institutions</title>
+    <title>CUET College Intelligence & Prediction Engine</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,215 +11,384 @@
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #111111;
-            color: #EAEAEA;
+            background-color: #0F1115;
+            color: #E5E7EB;
         }
         .hero-bg {
-            background-image: url('https://c4.wallpaperflare.com/wallpaper/754/557/317/palace-of-the-winds-jaipur-rajasthan-india-wallpaper-thumb.jpg');
+            background-image: url('https://images.unsplash.com/photo-1496307653780-42ee777d4833?auto=format&fit=crop&w=1400&q=80');
             background-size: cover;
             background-position: center;
-            background-attachment: fixed;
         }
-        .gold-text {
-            color: #D4AF37;
+        .accent-text {
+            color: #38BDF8;
         }
-        .btn-gold {
-            background-color: #D4AF37;
-            color: #111111;
+        .btn-accent {
+            background-color: #38BDF8;
+            color: #0F1115;
             transition: all 0.3s ease;
         }
-        .btn-gold:hover {
-            background-color: #E5C16B;
+        .btn-accent:hover {
+            background-color: #7DD3FC;
             transform: translateY(-2px);
-            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.2);
+            box-shadow: 0 4px 12px rgba(56, 189, 248, 0.25);
         }
         .section-title {
-            font-size: 2.5rem;
+            font-size: 2.25rem;
             font-weight: 700;
             margin-bottom: 1rem;
             text-align: center;
         }
         .section-subtitle {
             font-size: 1.125rem;
-            color: #A0A0A0;
+            color: #9CA3AF;
             text-align: center;
-            max-width: 600px;
+            max-width: 720px;
             margin: 0 auto 3rem auto;
         }
         .card {
-            background-color: #1A1A1A;
-            border: 1px solid #2a2a2a;
+            background-color: #151922;
+            border: 1px solid #232938;
             transition: all 0.3s ease;
         }
         .card:hover {
-            transform: translateY(-5px);
-            border-color: #D4AF37;
+            transform: translateY(-4px);
+            border-color: #38BDF8;
         }
         nav a {
             transition: color 0.3s ease;
         }
         nav a:hover {
-            color: #D4AF37;
+            color: #38BDF8;
+        }
+        .table-head {
+            background-color: #1C222F;
         }
     </style>
 </head>
 <body class="antialiased">
 
     <!-- Header -->
-    <header class="bg-black/80 backdrop-blur-sm fixed w-full z-50 top-0">
+    <header class="bg-[#0B0E14]/90 backdrop-blur-sm fixed w-full z-50 top-0">
         <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#" class="text-2xl font-bold gold-text tracking-wider">
-                Corporate Karo
+            <a href="#home" class="text-xl md:text-2xl font-bold accent-text tracking-wide">
+                CUET Insight Engine
             </a>
-            <div class="hidden md:flex space-x-8 items-center">
-                <a href="#home" class="text-gray-300">Home</a>
-                <a href="#about" class="text-gray-300">About</a>
-                <a href="#craft" class="text-gray-300">Our Craft</a>
-                <a href="#products" class="text-gray-300">Products</a>
-                <a href="#contact" class="bg-gray-800 text-white py-2 px-4 rounded-lg hover:bg-gray-700 transition">Institutional Inquiries</a>
+            <div class="hidden md:flex space-x-6 items-center text-sm">
+                <a href="#profile" class="text-gray-300">Profile</a>
+                <a href="#intake" class="text-gray-300">Intake Stages</a>
+                <a href="#finder" class="text-gray-300">Finder</a>
+                <a href="#predictor" class="text-gray-300">Predictor</a>
+                <a href="#strategy" class="text-gray-300">Strategy</a>
+                <a href="#contact" class="bg-[#1C222F] text-white py-2 px-4 rounded-lg hover:bg-[#273043] transition">Start Intake</a>
             </div>
             <button id="mobile-menu-button" class="md:hidden text-gray-300 focus:outline-none">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
             </button>
         </nav>
         <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4 space-y-2">
-            <a href="#home" class="block text-gray-300">Home</a>
-            <a href="#about" class="block text-gray-300">About</a>
-            <a href="#craft" class="block text-gray-300">Our Craft</a>
-            <a href="#products" class="block text-gray-300">Products</a>
-            <a href="#contact" class="block bg-gray-800 text-white py-2 px-4 rounded-lg hover:bg-gray-700 transition">Institutional Inquiries</a>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4 space-y-2 text-sm">
+            <a href="#profile" class="block text-gray-300">Profile</a>
+            <a href="#intake" class="block text-gray-300">Intake Stages</a>
+            <a href="#finder" class="block text-gray-300">Finder</a>
+            <a href="#predictor" class="block text-gray-300">Predictor</a>
+            <a href="#strategy" class="block text-gray-300">Strategy</a>
+            <a href="#contact" class="block bg-[#1C222F] text-white py-2 px-4 rounded-lg hover:bg-[#273043] transition">Start Intake</a>
         </div>
     </header>
 
     <!-- Hero Section -->
-    <section id="home" class="hero-bg min-h-screen flex items-center justify-center text-center text-white pt-20">
-        <div class="bg-black/60 p-8 md:p-16 rounded-lg">
-            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
-                Jaipur's Artistry, <span class="gold-text">Tailored for Your Institution</span>
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center text-center text-white pt-24">
+        <div class="bg-black/70 p-8 md:p-14 rounded-2xl max-w-3xl">
+            <p class="uppercase tracking-[0.3em] text-xs text-gray-300">CUET Admission Intelligence</p>
+            <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mt-4">
+                A <span class="accent-text">data-first</span> college & course predictor for CUET applicants.
             </h1>
-            <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
-                Handcrafted textiles for leading corporations, universities, colleges, and schools.
+            <p class="text-lg text-gray-300 mt-4">
+                Built to stop wrong subject choices, surface verified eligibility, and classify realistic admission chances across every CUET-accepting institution.
             </p>
-            <a href="#products" class="btn-gold font-bold py-3 px-8 rounded-lg text-lg uppercase tracking-wider">
-                Explore Our Solutions
-            </a>
+            <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact" class="btn-accent font-semibold py-3 px-8 rounded-lg uppercase tracking-wider">Start Intake</a>
+                <a href="#predictor" class="border border-gray-500 py-3 px-8 rounded-lg text-gray-200 hover:border-sky-300 transition">View Prediction Logic</a>
+            </div>
+            <p class="text-xs text-gray-400 mt-6">No guarantees. No false hope. Only eligibility-backed outcomes.</p>
         </div>
     </section>
 
-    <!-- About Us Section -->
-    <section id="about" class="py-20 bg-[#141414]">
+    <!-- Profile Summary -->
+    <section id="profile" class="py-20 bg-[#111622]">
         <div class="container mx-auto px-6">
-            <h2 class="section-title">Weaving Tradition into <span class="gold-text">Modern Brands</span></h2>
+            <h2 class="section-title">Profile Summary</h2>
             <p class="section-subtitle">
-                Corporate Karo bridges the gap between the rich heritage of Jaipuri artisans and the sophisticated needs of modern institutions.
+                This engine operates only on verified rules, historical cut-offs, and realistic assumptions. Missing data blocks predictions.
             </p>
-            <div class="flex flex-col md:flex-row items-center gap-12">
-                <div class="md:w-1/2">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4EttV77K6rILixl2UPglXfLpxrvAwdZxOgBrF7Thd3LC6tBgnjW3zSPRORJpFrZR8yyE" alt="Jaipur Artisan" class="rounded-lg shadow-2xl w-full h-auto object-cover">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div class="card rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-3">Student Details</h3>
+                    <ul class="space-y-2 text-gray-300 text-sm">
+                        <li><span class="text-gray-400">Name:</span> Pending intake</li>
+                        <li><span class="text-gray-400">Class 10 Board:</span> Pending intake</li>
+                        <li><span class="text-gray-400">Class 10 %:</span> Pending intake</li>
+                        <li><span class="text-gray-400">Category:</span> Pending intake</li>
+                        <li><span class="text-gray-400">Gender / State:</span> Pending intake</li>
+                    </ul>
                 </div>
-                <div class="md:w-1/2">
-                    <h3 class="text-3xl font-semibold mb-4">Our Philosophy</h3>
-                    <p class="text-gray-400 mb-4 leading-relaxed">
-                        We partner with local craftspeople from Jaipur, championing traditional techniques to create exceptional products. Our mission is to empower these artisans by bringing their masterful work to a larger stage, ensuring every piece tells a story of heritage and quality.
-                    </p>
-                    <p class="text-gray-400 leading-relaxed">
-                        By choosing us, you not only elevate your brand with authentic, handcrafted goods but also support the preservation of local artistry and contribute to sustainable livelihoods.
-                    </p>
+                <div class="card rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-3">Academic & Career Intent</h3>
+                    <ul class="space-y-2 text-gray-300 text-sm">
+                        <li><span class="text-gray-400">Intended Stream:</span> Pending intake</li>
+                        <li><span class="text-gray-400">Interest Domains:</span> Pending intake</li>
+                        <li><span class="text-gray-400">Institution Type:</span> Pending intake</li>
+                    </ul>
+                </div>
+                <div class="card rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-3">Subject & Risk Profile</h3>
+                    <ul class="space-y-2 text-gray-300 text-sm">
+                        <li><span class="text-gray-400">Subject Strength:</span> Pending intake</li>
+                        <li><span class="text-gray-400">Risk Appetite:</span> Pending intake</li>
+                        <li><span class="text-gray-400">CUET Score:</span> Pending intake</li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- The Jaipur Legacy Section -->
-    <section id="craft" class="py-20">
+    <!-- Intake Stages -->
+    <section id="intake" class="py-20">
         <div class="container mx-auto px-6">
-            <h2 class="section-title">The <span class="gold-text">Jaipur Legacy</span></h2>
+            <h2 class="section-title">Input Collection (Staged)</h2>
             <p class="section-subtitle">
-                Our products are infused with the soul of Jaipur, utilizing age-old techniques passed down through generations.
+                Every stage is mandatory. Incomplete inputs mean incomplete predictions. This engine does not motivate or overpromise.
             </p>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-                <div class="card p-6 text-center">
-                    <img src="https://placehold.co/500x350/1a1a1a/D4AF37?text=Block+Printing" alt="Block Printing" class="rounded-lg mb-4 w-full h-auto object-cover">
-                    <h3 class="text-2xl font-semibold mb-2 gold-text">Hand Block Printing</h3>
-                    <p class="text-gray-400">Intricate patterns carved into wooden blocks are meticulously hand-stamped onto fabric, creating unique and timeless designs.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="card rounded-xl p-6">
+                    <p class="text-xs uppercase tracking-widest text-gray-400">Stage 1</p>
+                    <h3 class="text-lg font-semibold mt-2">Student Details</h3>
+                    <p class="text-gray-400 text-sm mt-2">Name, Board, Class 10 %, Category, Gender, State quota.</p>
                 </div>
-                <div class="card p-6 text-center">
-                    <img src="https://placehold.co/500x350/1a1a1a/D4AF37?text=Embroidery" alt="Embroidery" class="rounded-lg mb-4 w-full h-auto object-cover">
-                    <h3 class="text-2xl font-semibold mb-2 gold-text">Artisanal Embroidery</h3>
-                    <p class="text-gray-400">Our skilled artisans employ a variety of traditional embroidery styles to add texture, elegance, and a bespoke touch to your products.</p>
+                <div class="card rounded-xl p-6">
+                    <p class="text-xs uppercase tracking-widest text-gray-400">Stage 2</p>
+                    <h3 class="text-lg font-semibold mt-2">Academic & Intent</h3>
+                    <p class="text-gray-400 text-sm mt-2">Stream, interest domains, institution-type preference.</p>
+                </div>
+                <div class="card rounded-xl p-6">
+                    <p class="text-xs uppercase tracking-widest text-gray-400">Stage 3</p>
+                    <h3 class="text-lg font-semibold mt-2">Subject & Risk</h3>
+                    <p class="text-gray-400 text-sm mt-2">Subject strength and risk appetite calibration.</p>
+                </div>
+                <div class="card rounded-xl p-6">
+                    <p class="text-xs uppercase tracking-widest text-gray-400">Stage 4</p>
+                    <h3 class="text-lg font-semibold mt-2">Performance Data</h3>
+                    <p class="text-gray-400 text-sm mt-2">CUET score with subject-wise breakdown.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Products Section -->
-    <section id="products" class="py-20 bg-[#141414]">
+    <!-- College & Course Finder -->
+    <section id="finder" class="py-20 bg-[#111622]">
         <div class="container mx-auto px-6">
-            <h2 class="section-title">Solutions for <span class="gold-text">Institutions</span></h2>
+            <h2 class="section-title">College & Course Finder</h2>
             <p class="section-subtitle">
-                Discover our range of customizable products, perfectly suited for the corporate and educational sectors.
+                Covers Delhi University (all colleges & courses), all Central Universities, State Universities accepting CUET, and Private/Professional institutions.
             </p>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <!-- Product Card 1 -->
-                <div class="card rounded-lg overflow-hidden shadow-lg">
-                    <img src="https://placehold.co/400x300/1a1a1a/D4AF37?text=Institutional+Linens" alt="Institutional Linens" class="w-full h-48 object-cover">
-                    <div class="p-6">
-                        <h3 class="text-xl font-semibold mb-2 gold-text">Institutional Linens</h3>
-                        <p class="text-gray-400">Durable and elegant bedsheets & covers for university hostels and corporate guesthouses.</p>
-                    </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div class="card rounded-xl p-6">
+                    <label class="text-sm text-gray-400">University</label>
+                    <select class="mt-2 w-full bg-[#0B0E14] text-gray-200 p-3 rounded-lg border border-[#263044]">
+                        <option>Choose University</option>
+                        <option>Delhi University</option>
+                        <option>Central University of Rajasthan</option>
+                        <option>State University (CUET)</option>
+                        <option>Private / Deemed University</option>
+                    </select>
                 </div>
-                <!-- Product Card 2 -->
-                <div class="card rounded-lg overflow-hidden shadow-lg">
-                    <img src="https://placehold.co/400x300/1a1a1a/D4AF37?text=Custom+Uniforms" alt="Corporate Uniforms" class="w-full h-48 object-cover">
-                    <div class="p-6">
-                        <h3 class="text-xl font-semibold mb-2 gold-text">Corporate Uniforms</h3>
-                        <p class="text-gray-400">Reflect your brand's identity with custom uniforms featuring subtle, handcrafted details.</p>
-                    </div>
+                <div class="card rounded-xl p-6">
+                    <label class="text-sm text-gray-400">College</label>
+                    <select class="mt-2 w-full bg-[#0B0E14] text-gray-200 p-3 rounded-lg border border-[#263044]">
+                        <option>Choose College</option>
+                        <option>All Colleges (DU)</option>
+                        <option>Affiliated College</option>
+                        <option>Professional Institute</option>
+                    </select>
                 </div>
-                <!-- Product Card 3 -->
-                <div class="card rounded-lg overflow-hidden shadow-lg">
-                    <img src="https://placehold.co/400x300/1a1a1a/D4AF37?text=Event+Merchandise" alt="Event Merchandise" class="w-full h-48 object-cover">
-                    <div class="p-6">
-                        <h3 class="text-xl font-semibold mb-2 gold-text">Event Merchandise</h3>
-                        <p class="text-gray-400">Custom hoodies, tees, and more for college fests, corporate events, and school functions.</p>
-                    </div>
+                <div class="card rounded-xl p-6">
+                    <label class="text-sm text-gray-400">Course</label>
+                    <select class="mt-2 w-full bg-[#0B0E14] text-gray-200 p-3 rounded-lg border border-[#263044]">
+                        <option>Choose Course</option>
+                        <option>BA (Hons) Economics</option>
+                        <option>BCom (Hons)</option>
+                        <option>BA LLB</option>
+                        <option>BSc (Hons) Computer Science</option>
+                    </select>
                 </div>
-                <!-- Product Card 4 -->
-                <div class="card rounded-lg overflow-hidden shadow-lg">
-                    <img src="https://placehold.co/400x300/1a1a1a/D4AF37?text=Bespoke+Gifting" alt="Bespoke Gifting" class="w-full h-48 object-cover">
-                    <div class="p-6">
-                        <h3 class="text-xl font-semibold mb-2 gold-text">Bespoke Gifting</h3>
-                        <p class="text-gray-400">Unique, handcrafted corporate gifts that leave a lasting impression.</p>
-                    </div>
+            </div>
+            <div class="mt-8 flex flex-wrap justify-center gap-3">
+                <span class="bg-[#1C222F] text-xs uppercase tracking-widest px-4 py-2 rounded-full text-gray-300">Academic-focused</span>
+                <span class="bg-[#1C222F] text-xs uppercase tracking-widest px-4 py-2 rounded-full text-gray-300">Professional-focused</span>
+                <span class="bg-[#1C222F] text-xs uppercase tracking-widest px-4 py-2 rounded-full text-gray-300">Balanced</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- College Predictor Table -->
+    <section id="predictor" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">College Predictor Table</h2>
+            <p class="section-subtitle">
+                Academic institutions follow strict cut-offs and 5-year trend logic. Professional institutions use score bands and profile fit.
+            </p>
+            <div class="overflow-x-auto rounded-xl border border-[#263044]">
+                <table class="min-w-full text-sm text-left">
+                    <thead class="table-head text-gray-300">
+                        <tr>
+                            <th class="px-4 py-3">Institution</th>
+                            <th class="px-4 py-3">Type</th>
+                            <th class="px-4 py-3">Eligibility</th>
+                            <th class="px-4 py-3">Cut-off / Score Band</th>
+                            <th class="px-4 py-3">Student vs Trend</th>
+                            <th class="px-4 py-3">Probability</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-[#263044]">
+                        <tr class="bg-[#0F141F]">
+                            <td class="px-4 py-3">Delhi University - SRCC</td>
+                            <td class="px-4 py-3">Academic</td>
+                            <td class="px-4 py-3 text-red-400">Not Eligible</td>
+                            <td class="px-4 py-3">Requires: Math + Domain</td>
+                            <td class="px-4 py-3">Missing subject match</td>
+                            <td class="px-4 py-3">⛔</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3">Central University of Punjab</td>
+                            <td class="px-4 py-3">Academic</td>
+                            <td class="px-4 py-3 text-yellow-300">Eligible</td>
+                            <td class="px-4 py-3">5Y Cut-off: 690 → 720</td>
+                            <td class="px-4 py-3">Below trend by 18</td>
+                            <td class="px-4 py-3">🔴 Low</td>
+                        </tr>
+                        <tr class="bg-[#0F141F]">
+                            <td class="px-4 py-3">State University (CUET)</td>
+                            <td class="px-4 py-3">Academic</td>
+                            <td class="px-4 py-3 text-green-400">Eligible</td>
+                            <td class="px-4 py-3">5Y Cut-off: 610 → 640</td>
+                            <td class="px-4 py-3">Above trend by 12</td>
+                            <td class="px-4 py-3">🟢 High</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3">Private University - BBA</td>
+                            <td class="px-4 py-3">Professional</td>
+                            <td class="px-4 py-3 text-green-400">Eligible</td>
+                            <td class="px-4 py-3">Score band: 480-560</td>
+                            <td class="px-4 py-3">Within band, profile fit</td>
+                            <td class="px-4 py-3">🟡 Moderate</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reality Check -->
+    <section id="reality" class="py-20 bg-[#111622]">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">Reality Check</h2>
+            <p class="section-subtitle">
+                Unrealistic targets are flagged early. We call out lost opportunities due to missing subject combinations.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="card rounded-xl p-6">
+                    <h3 class="text-lg font-semibold">Unrealistic Academic Targets</h3>
+                    <p class="text-gray-400 text-sm mt-2">Institutions with cut-offs above predicted scores are marked as high risk.</p>
+                </div>
+                <div class="card rounded-xl p-6">
+                    <h3 class="text-lg font-semibold">Safer Professional Alternatives</h3>
+                    <p class="text-gray-400 text-sm mt-2">Score bands + profile fit logic highlight viable private or professional options.</p>
+                </div>
+                <div class="card rounded-xl p-6">
+                    <h3 class="text-lg font-semibold">Lost Opportunities</h3>
+                    <p class="text-gray-400 text-sm mt-2">Missing CUET domain subjects are surfaced with exact eligibility reasons.</p>
                 </div>
             </div>
         </div>
     </section>
-    
+
+    <!-- Strategy Recommendation -->
+    <section id="strategy" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">Strategy Recommendation</h2>
+            <p class="section-subtitle">
+                Output is segmented for academic vs professional paths, with a balanced preference list when requested.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="card rounded-xl p-6">
+                    <h3 class="text-lg font-semibold">Best Academic Options</h3>
+                    <ul class="text-gray-400 text-sm mt-3 space-y-2">
+                        <li>Strict cut-off match + 5-year trend alignment.</li>
+                        <li>Category and quota rules applied explicitly.</li>
+                    </ul>
+                </div>
+                <div class="card rounded-xl p-6">
+                    <h3 class="text-lg font-semibold">Best Professional Options</h3>
+                    <ul class="text-gray-400 text-sm mt-3 space-y-2">
+                        <li>Score band fit + profile match review.</li>
+                        <li>Admissions flexibility noted per institution.</li>
+                    </ul>
+                </div>
+                <div class="card rounded-xl p-6">
+                    <h3 class="text-lg font-semibold">Balanced Preference List</h3>
+                    <ul class="text-gray-400 text-sm mt-3 space-y-2">
+                        <li>Mix of safe, moderate, and aggressive picks.</li>
+                        <li>Risk appetite mapped to options.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dual Output Mode -->
+    <section id="dual" class="py-20 bg-[#111622]">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">Dual Output Mode</h2>
+            <p class="section-subtitle">
+                Student-friendly view for decisions. Parent-friendly view for data and trends.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="card rounded-xl p-6">
+                    <h3 class="text-lg font-semibold">Student-Friendly</h3>
+                    <p class="text-gray-400 text-sm mt-2">Clear eligibility, chance levels, and next-step choices.</p>
+                </div>
+                <div class="card rounded-xl p-6">
+                    <h3 class="text-lg font-semibold">Parent-Friendly</h3>
+                    <p class="text-gray-400 text-sm mt-2">Cut-off history, seat intake context, and competitive trends.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Contact Section -->
     <section id="contact" class="py-20">
         <div class="container mx-auto px-6">
-            <h2 class="section-title">Institutional & <span class="gold-text">Bulk Inquiries</span></h2>
+            <h2 class="section-title">Start Your Intake</h2>
             <p class="section-subtitle">
-                Let's collaborate. Reach out to us for a consultation on how we can meet your institution's specific needs.
+                Submit only verified information. Wrong inputs lead to wrong predictions.
             </p>
-            <div class="max-w-2xl mx-auto bg-[#1A1A1A] p-8 rounded-lg border border-[#2a2a2a]">
-                <form>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-                        <input type="text" placeholder="Your Name" class="w-full bg-[#111] text-gray-300 p-3 rounded-lg border border-[#333] focus:outline-none focus:border-gold-text">
-                        <input type="email" placeholder="Official Email" class="w-full bg-[#111] text-gray-300 p-3 rounded-lg border border-[#333] focus:outline-none focus:border-gold-text">
+            <div class="max-w-3xl mx-auto bg-[#151922] p-8 rounded-xl border border-[#263044]">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <input type="text" placeholder="Full Name" class="w-full bg-[#0B0E14] text-gray-200 p-3 rounded-lg border border-[#263044]">
+                        <input type="text" placeholder="Category (Gen/OBC/SC/ST/EWS)" class="w-full bg-[#0B0E14] text-gray-200 p-3 rounded-lg border border-[#263044]">
                     </div>
-                    <div class="mb-6">
-                        <input type="text" placeholder="Institution / Company Name" class="w-full bg-[#111] text-gray-300 p-3 rounded-lg border border-[#333] focus:outline-none focus:border-gold-text">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <input type="text" placeholder="Class 10 Board" class="w-full bg-[#0B0E14] text-gray-200 p-3 rounded-lg border border-[#263044]">
+                        <input type="text" placeholder="Class 10 Percentage" class="w-full bg-[#0B0E14] text-gray-200 p-3 rounded-lg border border-[#263044]">
                     </div>
-                    <div class="mb-6">
-                        <textarea placeholder="Your Requirements" rows="5" class="w-full bg-[#111] text-gray-300 p-3 rounded-lg border border-[#333] focus:outline-none focus:border-gold-text"></textarea>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <input type="text" placeholder="CUET Expected/Actual Score" class="w-full bg-[#0B0E14] text-gray-200 p-3 rounded-lg border border-[#263044]">
+                        <input type="text" placeholder="Risk Appetite (Safe/Balanced/Aggressive)" class="w-full bg-[#0B0E14] text-gray-200 p-3 rounded-lg border border-[#263044]">
                     </div>
+                    <textarea placeholder="Subject-wise performance and intended domain(s)" rows="4" class="w-full bg-[#0B0E14] text-gray-200 p-3 rounded-lg border border-[#263044]"></textarea>
                     <div class="text-center">
-                        <button type="submit" class="btn-gold font-bold py-3 px-8 rounded-lg text-lg uppercase tracking-wider">
-                            Submit Inquiry
-                        </button>
+                        <button type="submit" class="btn-accent font-semibold py-3 px-8 rounded-lg uppercase tracking-wider">Submit Intake</button>
                     </div>
                 </form>
             </div>
@@ -227,27 +396,20 @@
     </section>
 
     <!-- Footer -->
-    <footer class="bg-black py-8">
+    <footer class="bg-[#0B0E14] py-8">
         <div class="container mx-auto px-6 text-center text-gray-500">
-            <p class="text-2xl font-bold gold-text tracking-wider mb-4">Corporate Karo</p>
-            <div class="flex justify-center space-x-6 mb-4">
-                <a href="#" class="hover:text-gold-text">Facebook</a>
-                <a href="#" class="hover:text-gold-text">Instagram</a>
-                <a href="#" class="hover:text-gold-text">LinkedIn</a>
-            </div>
-            <p>&copy; 2024 Corporate Karo. All Rights Reserved.</p>
+            <p class="text-xl font-bold accent-text tracking-wide mb-2">CUET Insight Engine</p>
+            <p class="text-sm">Verified eligibility. Transparent cut-offs. No admission guarantees.</p>
         </div>
     </footer>
-    
+
     <script>
-        // Mobile menu toggle
         const mobileMenuButton = document.getElementById('mobile-menu-button');
         const mobileMenu = document.getElementById('mobile-menu');
         mobileMenuButton.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
         });
 
-        // Close mobile menu when a link is clicked
         const mobileMenuLinks = mobileMenu.getElementsByTagName('a');
         for (let link of mobileMenuLinks) {
             link.addEventListener('click', () => {
@@ -258,4 +420,3 @@
 
 </body>
 </html>
-
